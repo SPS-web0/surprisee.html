@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Ans</title>
+<style>
+:root{--ink:#332b3a;--pink:#ffe5ef;--rose:#f58eae;--cream:#fffaf4;--blue:#b9d9f4;--yellow:#ffe7a6}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Trebuchet MS",Arial,sans-serif;color:var(--ink);background:linear-gradient(135deg,#fff4f7,#f5f1ff,#fff9ed);overflow-x:hidden}
+header{min-height:100vh;display:grid;place-items:center;text-align:center;padding:28px;position:relative;overflow:hidden}
+.wrap{width:min(900px,92%);margin:auto}
+.card{background:#ffffffd9;border:2px solid #fff;border-radius:28px;padding:clamp(22px,5vw,48px);box-shadow:0 16px 45px #55405b18;margin:26px auto}
+h1{font-size:clamp(2.7rem,9vw,5.8rem);line-height:1.02;margin:12px 0;color:#df6f98}
+h2{font-size:clamp(1.7rem,5vw,2.6rem);margin:8px 0 16px}
+p{font-size:1.06rem;line-height:1.8}
+.kicker{letter-spacing:3px;text-transform:uppercase;font-size:.75rem;font-weight:bold;color:#9b7890}
+button,.btn{border:0;border-radius:999px;padding:13px 22px;background:#e982a5;color:white;font-weight:bold;font-size:1rem;cursor:pointer;box-shadow:0 7px 18px #e982a544}
+button:hover,.btn:hover{transform:translateY(-2px)}
+nav{position:sticky;top:0;z-index:5;background:#fffaf0eF;backdrop-filter:blur(12px);padding:10px;text-align:center}
+nav a{display:inline-block;color:#78546b;text-decoration:none;font-size:.88rem;font-weight:bold;margin:6px 10px}
+.float{position:absolute;font-size:clamp(2rem,6vw,4rem);animation:bob 3s ease-in-out infinite}
+.f1{left:8%;top:18%}.f2{right:8%;top:25%;animation-delay:.7s}.f3{left:16%;bottom:15%;animation-delay:1.2s}.f4{right:15%;bottom:13%;animation-delay:.3s}
+@keyframes bob{50%{transform:translateY(-16px) rotate(5deg)}}
+.catmouse{font-size:clamp(3rem,10vw,6rem);margin:12px}
+.pill{display:inline-block;background:#fff0f5;border-radius:999px;padding:8px 13px;margin:5px;font-size:.9rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px}
+.tile{background:var(--cream);padding:18px;border-radius:20px;border:1px solid #f7e6ed}
+.tile b{display:block;font-size:1.1rem;margin-bottom:7px}
+.quote{font-family:Georgia,serif;font-size:1.25rem;line-height:1.7;color:#85546b}
+.hidden{display:none}
+footer{text-align:center;padding:35px 16px;color:#8d7180}
+#quizResult{font-weight:bold;margin-top:12px;color:#b64e78}
+.mouse{position:fixed;bottom:12px;left:-70px;font-size:2rem;z-index:3;animation:run 18s linear infinite}
+@keyframes run{to{left:110%}}
+@media(max-width:520px){nav a{margin:5px;font-size:.78rem}.card{border-radius:22px}}
+</style>
+</head>
+<body>
+<nav>
+<a href="#story">Our story</a><a href="#about">The birthday boy</a><a href="#awards">Awards</a><a href="#duas">Duas</a><a href="#letter">A letter</a>
+</nav>
+<header>
+<div class="float f1">🐭</div><div class="float f2">🐱</div><div class="float f3">🎈</div><div class="float f4">⭐</div>
+<div class="wrap">
+<div class="kicker">A little birthday surprise · 27 December</div>
+<div class="catmouse">🐱 💨 🐭</div>
+<h1>Happy Birthday<br>Ans!</h1>
+<p>To the one and only Angry Bird with a secretly soft heart</p>
+<p>Ready for a little Tom & Jerry style birthday adventure?</p>
+<button onclick="document.querySelector('#story').scrollIntoView()">Let's begin ✨</button>
+</div>
+</header>
+
+<main class="wrap">
+<section class="card" id="story">
+<div class="kicker">Chapter 01 · The plot twist</div>
+<h2>From classmates to CZN</h2>
+<p>Who knew that two people who first met as classmates would end up with this unexpected CZN connection</p>
+<p>Life has its own funny ways of introducing people. Some become a memory, some become a lesson, and some become a part of the story in a way you never planned</p>
+<p>And somehow, our story came with random conversations, teasing, funny moments and a friendship that deserves its own little chapter</p>
+<div class="catmouse">🐱 🤝 🐭</div>
+<p class="quote">Not every good connection needs a long explanation. Sometimes, it is simply a lovely plot twist</p>
+</section>
+
+<section class="card" id="about">
+<div class="kicker">Chapter 02 · The birthday boy</div>
+<h2>Meet Mr. Angry Bird</h2>
+<div class="grid">
+<div class="tile"><b>😤 Outside mode</b>Serious expressions and a little bit of attitude</div>
+<div class="tile"><b>🫶 Inside mode</b>A soft, caring and genuinely thoughtful side</div>
+<div class="tile"><b>🧠 Special talent</b>Overthinking things that do not even need overthinking</div>
+<div class="tile"><b>🏏 Match mode</b>Cricket, focus and full commentary energy</div>
+<div class="tile"><b>🍛 Happiness formula</b>A good plate of biryani can fix the mood</div>
+<div class="tile"><b>💙 Signature energy</b>Simply being Ans, in his own way</div>
+</div>
+<p>One thing is certain: the serious face does not tell the whole story. There is a kind heart behind that Angry Bird expression</p>
+</section>
+
+<section class="card" id="awards">
+<div class="kicker">Chapter 03 · Official ceremony</div>
+<h2>The CZN Awards</h2>
+<div class="grid">
+<div class="tile"><b>🏆 The Angry Bird Award</b>For looking annoyed even when absolutely nothing happened</div>
+<div class="tile"><b>🏆 The Overthinking Champion</b>For turning one tiny thought into a complete research project</div>
+<div class="tile"><b>🏆 The Biryani Specialist</b>For having excellent priorities when food is involved</div>
+<div class="tile"><b>🏆 The Secret Softie</b>For proving that a caring heart can hide behind a serious face</div>
+</div>
+<p>Congratulations on winning every category without even attending the ceremony</p>
+</section>
+
+<section class="card">
+<div class="kicker">Chapter 04 · Birthday schedule</div>
+<h2>A perfect birthday plan</h2>
+<div class="grid">
+<div class="tile"><b>🌅 Morning</b>Wake up with gratitude, receive heartfelt duas and start the day with a peaceful smile</div>
+<div class="tile"><b>☀️ Afternoon</b>Enjoy your favourite food, a little cricket and a break from unnecessary stress</div>
+<div class="tile"><b>🌙 Evening</b>Make beautiful memories, laugh freely and enjoy every little moment</div>
+<div class="tile"><b>✨ Night</b>End the day with a grateful heart and hopes for an even better year ahead</div>
+</div>
+</section>
+
+<section class="card" id="duas">
+<div class="kicker">Chapter 05 · A bundle of duas</div>
+<h2>May Allah bless your new year</h2>
+<p>May Allah grant you good health, peace of heart, happiness and a life filled with barakah</p>
+<p>May He make every difficult path easy for you and open doors of success that are best for your duniya and akhirah</p>
+<p>May Allah protect you from worries, disappointments and everything that takes away your peace</p>
+<p>May every sincere dua you make be answered in the most beautiful way and may you always be surrounded by genuine people who wish well for you</p>
+<p>May your efforts bring fruitful results, your knowledge become beneficial and your future be brighter than you imagine</p>
+<p>May Allah keep your family safe, healthy and happy, and grant you countless moments to make them proud</p>
+<p class="quote">Ameen Sum Ameen 🤍</p>
+</section>
+
+<section class="card">
+<div class="kicker">Chapter 06 · Tiny CZN test</div>
+<h2>How well do you know Ans?</h2>
+<p>Choose the most accurate answer</p>
+<p><b>What is most likely to make this birthday boy happy?</b></p>
+<div class="grid">
+<button onclick="answer(false)">A long lecture 😂</button>
+<button onclick="answer(true)">Biryani 🍛</button>
+<button onclick="answer(false)">More overthinking 🧠</button>
+</div>
+<div id="quizResult"></div>
+</section>
+
+<section class="card" id="letter">
+<div class="kicker">Chapter 07 · A note from the heart</div>
+<h2>A little letter for you 💌</h2>
+<p>Some people become a part of our lives without any big announcement. They simply arrive, and with time, their presence becomes familiar and meaningful</p>
+<p>From being classmates to becoming CZN, this connection has its own unexpected charm. There have been funny moments, random teasing and little things that make this bond memorable</p>
+<p>On your birthday, I genuinely pray that life treats you kindly. May you find peace in the moments when things feel confusing, strength when challenges come your way and happiness in the simplest parts of everyday life</p>
+<p>Never stop being caring, never lose that soft side and never doubt that you are capable of achieving beautiful things</p>
+<p>And one special birthday request: thori overthinking kam, thori si smile zyada, and biryani unlimited 😂</p>
+<p class="quote">With lots of duas, good wishes and CZN wali teasing ♡</p>
+<button onclick="document.querySelector('#final').scrollIntoView()">One last surprise →</button>
+</section>
+
+<section class="card" id="final" style="text-align:center">
+<div class="catmouse">🎂 🐱 🐭 🎈</div>
+<div class="kicker">The final chapter</div>
+<h2>Once again, Happy Birthday Ans!</h2>
+<p>May this year bring you closer to your dreams, fill your days with genuine happiness and give you countless reasons to thank Allah</p>
+<p>Stay blessed, stay kind, keep smiling and please give that overthinking department a little holiday</p>
+<h1 style="font-size:clamp(2rem,7vw,4rem)">Have the best year ahead!</h1>
+<p>Made with duas, memories and a little CZN teasing ♡</p>
+<button onclick="window.scrollTo({top:0,behavior:'smooth'})">Replay the surprise ↻</button>
+</section>
+</main>
+<div class="mouse">🐭</div>
+<footer>For Syed Muhammad Ans · 27 December 2026</footer>
+<script>
+function answer(correct){
+ const box=document.getElementById('quizResult');
+ box.textContent=correct?'Correct! Biryani is clearly the winning answer 🍛😂':'Nice try, but we all know biryani wins 🍛';
+}
+</script>
+</body>
+</html>
